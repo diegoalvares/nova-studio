@@ -287,3 +287,25 @@ footer {
         padding: 70px 7%;
     }
 }
+
+
+
+.contato h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 20px;
+}
+
+.contato > p:not(.subtitulo) {
+    max-width: 550px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #dedbd3;
+}
+
+.contato .botao {
+    transition: background 0.3s ease;
+}
+
+.contato .botao:hover {
+    background: #806b4d;
+}

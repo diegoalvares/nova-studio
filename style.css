@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #292821;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #f8f6f1;
+}
+
+header h2 span {
+    color: #a58b65;
+    margin-left: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292821;
+}
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(90deg, #292821, #77715f);
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content p {
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #a58b65;
+    color: white;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.sobre, .servicos, .contato {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.sobre p {
+    max-width: 600px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.cards article {
+    padding: 35px 20px;
+    background: #f4f1ea;
+}
+
+.cards p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+
+.contato {
+    background: #292821;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #1e1d19;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}

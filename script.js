@@ -1,6 +1,8 @@
 const menuToggle = document.getElementById("menu-toggle");
 const menu = document.getElementById("menu");
 
+/* ACESSIBILIDADE: FOCO DO TECLADO */
+
 menuToggle.addEventListener("click", function() {
 
     menu.classList.toggle("active");

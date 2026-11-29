@@ -164,3 +164,36 @@ footer {
     color: #716b60;
     line-height: 1.7;
 }
+
+
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+    color: #292821;
+}
+
+@media (max-width: 700px) {
+    header {
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    header nav.active {
+        display: flex;
+    }
+}

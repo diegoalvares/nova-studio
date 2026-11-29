@@ -11,13 +11,18 @@
     <header>
         <h2>NOVA<span>STUDIO</span></h2>
 
-        <nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="menu">
             <a href="#inicio">Início</a>
             <a href="#sobre">Sobre</a>
             <a href="#servicos">Serviços</a>
             <a href="#contato">Contato</a>
         </nav>
     </header>
+
 
     <main>
         <section id="inicio" class="hero">
@@ -67,7 +72,7 @@
     </main>
 
     <footer>
-        <p>© 2026 NOVA Studio. Todos os direitos reservados.</p>
+        <p>© <span id="ano"></span> NOVA Studio. Todos os direitos reservados.</p>
     </footer>
 
     <script src="script.js"></script>
